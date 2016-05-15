@@ -1,0 +1,1 @@
+This is a lunar lander in C. I wrote this for CMPUT 201 assignment. Need to implement with sketchpad and a map file called landscape.txt
